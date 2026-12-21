@@ -52,9 +52,4 @@ docker rm my-container
 docker rmi my-web-server
 ```
 
-## Good practices (as you grow this project)
-- Use small base images (like `alpine`) to keep images lightweight
-- Never store secrets/passwords inside the image
-- One process per container
-- Always add a `HEALTHCHECK` so Docker knows if the app is actually working
-- Use `.dockerignore` to avoid copying unnecessary files into the image
+
